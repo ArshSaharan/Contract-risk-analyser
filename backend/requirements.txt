@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pymupdf
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+sentence-transformers
+transformers
+torch
+python-multipart
+pydantic
+python-docx
+google-generativeai
